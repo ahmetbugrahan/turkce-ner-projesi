@@ -1,0 +1,32 @@
+Ahmet B-PER
+Ankara'da B-LOC
+yaşıyor O
+. O
+
+Elif B-PER
+İstanbul'a B-LOC
+gitti O
+. O
+
+Türk B-ORG
+Hava I-ORG
+Yolları I-ORG
+uçuşları O
+iptal O
+edildi O
+. O
+
+Mehmet B-PER
+Fırat B-ORG
+Üniversitesi I-ORG
+öğrencisidir O
+. O
+
+Ali B-PER
+10 B-DATE
+Mart I-DATE
+2026 I-DATE
+tarihinde O
+Ankara'ya B-LOC
+gitti O
+. O
